@@ -1,7 +1,7 @@
 # Ducknest site - deploy notes
 
 Upload everything in this folder to the ROOT of your GitHub Pages repo
-(site URL: https://ducknest-company.github.io/.com/).
+(site URL: https://ducknest-company.github.io/.com/). 
 
 index.html      main site (Poultry Farming button -> poultry/)
 dashboard.html  customer sign-up / login / dashboard (Product button -> product.html)
